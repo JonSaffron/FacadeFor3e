@@ -48,29 +48,20 @@
 
   <!-- .net 10 -->
   <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows' or '$(TargetFramework)' == 'net10.0'">
-	  <PackageReference Include="System.ServiceModel.Http" Version="10.0.652802" />
-	  <PackageReference Include="System.ServiceModel.Primitives" Version="10.0.652802" />
-
-	  <!-- This package is not normally referenced directly, but versions before 10.0.13 contain a vulnerability -->
-	  <PackageReference Include="System.Security.Cryptography.Xml" Version="[10.0.13,)" />
+	  <PackageReference Include="System.ServiceModel.Http" Version="10.1.0" />
+	  <PackageReference Include="System.ServiceModel.Primitives" Version="10.1.0" />
   </ItemGroup>
   
   <!-- .net framework -->
   <ItemGroup Condition="'$(TargetFramework)' == 'net481'">
-    <PackageReference Include="System.ServiceModel.Http" Version="10.0.652802" />
-    <PackageReference Include="System.ServiceModel.Primitives" Version="10.0.652802" />
-
-    <!-- This package is not normally referenced directly, but versions before 10.0.13 contain a vulnerability -->
-    <PackageReference Include="System.Security.Cryptography.Xml" Version="[10.0.13,)" />
+    <PackageReference Include="System.ServiceModel.Http" Version="10.1.0" />
+    <PackageReference Include="System.ServiceModel.Primitives" Version="10.1.0" />
   </ItemGroup>
 
   <!-- .net standard 2 -->
   <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
-    <PackageReference Include="System.ServiceModel.Http" Version="10.0.652802" />
-	<PackageReference Include="System.ServiceModel.Primitives" Version="10.0.652802" />
-
-	<!-- This package is not normally referenced directly, but versions before 10.0.13 contain a vulnerability -->
-	<PackageReference Include="System.Security.Cryptography.Xml" Version="[10.0.13,)" />
+    <PackageReference Include="System.ServiceModel.Http" Version="10.1.0" />
+	<PackageReference Include="System.ServiceModel.Primitives" Version="10.1.0" />
   </ItemGroup>
 
   <ItemGroup>

@@ -10,6 +10,7 @@ namespace FacadeFor3e.ProcessCommandBuilder
     /// <summary>
     /// A collection of <see cref="NamedAttributeValue"/> objects
     /// </summary>
+    /// <remarks>The collection has an order, so when enumerated, it will output in the same order the items were entered</remarks>
     [PublicAPI]
     public class AttributeCollection : Collection<NamedAttributeValue>
         {
