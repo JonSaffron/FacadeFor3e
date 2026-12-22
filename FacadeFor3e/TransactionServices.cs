@@ -236,9 +236,9 @@ namespace FacadeFor3e
                 }
             }
 
-        internal TransactionServiceClient SoapClient => this._transactionServiceSoapClient.Value!;
+        internal TransactionServiceClient SoapClient => this._transactionServiceSoapClient.Value;
 
-        private static Logger Logger => LazyLogger.Value!;
+        private static Logger Logger => LazyLogger.Value;
 
         private static TransactionServiceClient BuildSoapClient(Uri endPoint, NetworkCredential? networkCredentials)
             {

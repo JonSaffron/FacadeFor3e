@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Globalization;
 using JetBrains.Annotations;
 
 #if !NET6_0_OR_GREATER
@@ -46,7 +47,7 @@ namespace FacadeFor3e.ProcessCommandBuilder
         /// <inheritdoc />
         public override string ToString()
             {
-            return this.Value.HasValue ? this.Value.Value.ToString("yyyy-MM-dd") : string.Empty;
+            return this.Value.HasValue ? this.Value.Value.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) : string.Empty;
             }
 
         /// <summary>

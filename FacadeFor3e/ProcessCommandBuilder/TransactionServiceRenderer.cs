@@ -184,10 +184,10 @@ namespace FacadeFor3e.ProcessCommandBuilder
                     this.Writer.WriteValue(guidAttribute.Value!.Value.ToString("D"));
                     break;
                 case DateAttribute dateAttribute:
-                    this.Writer.WriteValue(dateAttribute.Value!.Value.ToString("yyyy-MM-dd"));
+                    this.Writer.WriteValue(dateAttribute.Value!.Value.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture));
                     break;
                 case DateTimeAttribute dateTimeAttribute:
-                    this.Writer.WriteValue(dateTimeAttribute.Value!.Value.ToString("yyyy-MM-dd HH:mm:ss"));
+                    this.Writer.WriteValue(dateTimeAttribute.Value!.Value.ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture));
                     break;
                 case BoolAttribute boolAttribute:
                     this.Writer.WriteValue(boolAttribute.Value.ToString().ToLowerInvariant());

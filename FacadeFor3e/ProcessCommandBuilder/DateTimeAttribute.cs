@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Globalization;
 using JetBrains.Annotations;
 
 namespace FacadeFor3e.ProcessCommandBuilder
@@ -40,7 +41,7 @@ namespace FacadeFor3e.ProcessCommandBuilder
         /// <inheritdoc />
         public override string ToString()
             {
-            return this.Value.HasValue ? this.Value.Value.ToString("yyyy-MM-dd HH:mm:ss") : string.Empty;
+            return this.Value.HasValue ? this.Value.Value.ToString("yyyy-MM-dd HH:mm:ss", CultureInfo.InvariantCulture) : string.Empty;
             }
 
         /// <summary>

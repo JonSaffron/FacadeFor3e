@@ -40,7 +40,7 @@ namespace FacadeFor3e
             {
 #pragma warning disable CA1416
             var response = this._transactionServices.IsImpersonating
-                ? WindowsIdentity.RunImpersonated(this._transactionServices.AccountToImpersonate!.AccessToken!, Func)
+                ? WindowsIdentity.RunImpersonated(this._transactionServices.AccountToImpersonate!.AccessToken, Func)
                 : Func();
 #pragma warning restore CA1416
 
